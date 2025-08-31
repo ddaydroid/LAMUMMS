@@ -1,0 +1,1 @@
+C:\UNPACK\METADATA\INPUTTEST.MBIN >>> Could not decompile! (Known Depricated)
